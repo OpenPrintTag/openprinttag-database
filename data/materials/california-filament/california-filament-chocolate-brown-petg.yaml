@@ -1,0 +1,20 @@
+name: Chocolate Brown PETG
+slug: california-filament-chocolate-brown-petg
+brand:
+  slug: california-filament
+class: FFF
+abbreviation: PETG
+tags: []
+certifications: []
+secondary_colors: []
+properties:
+  min_print_temperature: 230
+  max_print_temperature: 240
+  min_bed_temperature: 80
+  max_bed_temperature: 90
+uuid: 7fd5e36e-4e79-5226-b2e9-361551220a2c
+photos:
+- url: /tmp/assets/california-filament/california-filament-chocolate-brown-petg/chocolate-brown-petg-filament-175mm-7269147.jpg
+  type: package
+primary_color:
+  color_rgba: '#342727ff'
