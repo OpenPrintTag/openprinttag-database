@@ -10,10 +10,14 @@ tags:
 - translucent
 certifications: []
 primary_color:
-  color_rgba: '#FEFEFFCC'
+  color_rgba: '#fefeffcc'
 secondary_colors: []
 photos:
 - url: https://store.sunlu.com/cdn/shop/files/SUNLUPP_Polypropylene_3DPrinterFilament1KG_6.png
   type: package
-properties: {}
+properties:
+  min_print_temperature: 210
+  max_print_temperature: 230
+  min_bed_temperature: 50
+  max_bed_temperature: 60
 uuid: 18b22a6f-e7a9-54a3-ac11-a110d01a04e0
