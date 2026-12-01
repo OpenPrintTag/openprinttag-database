@@ -12,8 +12,8 @@ This repository is a **publicly editable database** of 3D printing materials sto
 
 **What's inside:**
 - **144 brands** — Material manufacturers from Prusament to Hatchbox
-- **16,743 materials** — PLA, PETG, ASA, TPU and many more with detailed properties
-- **19,373 packages** — Physical products with GTINs/barcodes
+- **16,745 materials** — PLA, PETG, ASA, TPU and many more with detailed properties
+- **19,375 packages** — Physical products with GTINs/barcodes
 - **119 containers** — Spool specifications and dimensions
 
 *Note: These values are generated automatically by* `scripts/update_stats.py` *— CI updates them after every merge to `main`. Do not edit them manually.*
