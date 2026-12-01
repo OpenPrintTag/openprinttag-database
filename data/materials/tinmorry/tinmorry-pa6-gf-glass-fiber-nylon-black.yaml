@@ -1,0 +1,26 @@
+name: PA6-GF Glass Fiber Nylon Black
+slug: tinmorry-pa6-gf-glass-fiber-nylon-black
+brand:
+  slug: tinmorry
+class: FFF
+abbreviation: PA6-GF
+type: PA6
+tags:
+- abrasive
+- contains_glass_fiber
+- contains_glass
+certifications: []
+primary_color:
+  color_rgba: '#1d1d1dff'
+secondary_colors: []
+photos:
+- url: https://files.openprinttag.org/tinmorry/tinmorry-pa6-gf-glass-fiber-nylon-black/89f24b8001cbfc079aa7d2036e402f08.jpg
+  type: package
+properties:
+  min_print_temperature: 270
+  max_print_temperature: 290
+  min_bed_temperature: 90
+  max_bed_temperature: 110
+  drying_temperature: 80
+  drying_time: 480
+uuid: 69f4a765-78e0-5d02-9e72-44c2f5074c9d
