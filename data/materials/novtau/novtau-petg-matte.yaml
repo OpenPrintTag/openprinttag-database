@@ -1,0 +1,17 @@
+uuid: f82af653-e523-5ccb-869f-f13338882025
+slug: novtau-petg-matte
+brand:
+  slug: novtau
+brand_specific_id: petg-matte
+name: PETG Matte
+class: FFF
+type: PETG
+abbreviation: PETG
+url: https://novtau.com/filaments/petg-matte
+tags:
+- matte
+properties:
+  min_print_temperature: 230
+  max_print_temperature: 255
+  min_bed_temperature: 70
+  max_bed_temperature: 85

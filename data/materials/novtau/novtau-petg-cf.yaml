@@ -1,0 +1,20 @@
+uuid: a092ae94-12c7-513b-8a07-436e67d0092e
+slug: novtau-petg-cf
+brand:
+  slug: novtau
+brand_specific_id: petg-cf
+name: PETG-CF
+class: FFF
+type: PETG
+abbreviation: PETG-CF
+url: https://novtau.com/filaments/petg-cf
+tags:
+- contains_carbon_fiber
+- abrasive
+properties:
+  min_print_temperature: 240
+  max_print_temperature: 270
+  min_bed_temperature: 65
+  max_bed_temperature: 75
+  drying_temperature: 65
+  drying_time: 480
