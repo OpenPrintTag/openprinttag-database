@@ -1,0 +1,18 @@
+uuid: 1f651fb7-2a42-561d-bf12-680a7fdf36f1
+slug: novtau-tpu-95a-high-flow
+brand:
+  slug: novtau
+brand_specific_id: tpu-95a-high-flow
+name: TPU 95A High-Flow
+class: FFF
+type: TPU
+abbreviation: TPU
+url: https://novtau.com/filaments/tpu-95a-high-flow
+properties:
+  min_print_temperature: 200
+  max_print_temperature: 230
+  min_bed_temperature: 25
+  max_bed_temperature: 50
+  drying_temperature: 70
+  drying_time: 480
+  hardness_shore_a: 95

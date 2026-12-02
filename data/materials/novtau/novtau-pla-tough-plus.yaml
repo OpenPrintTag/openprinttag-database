@@ -1,0 +1,17 @@
+uuid: d882e5ec-f6a3-50f5-ae22-af5c10ac363e
+slug: novtau-pla-tough-plus
+brand:
+  slug: novtau
+brand_specific_id: pla-tough-plus
+name: PLA Tough+
+class: FFF
+type: PLA
+abbreviation: PLA+
+url: https://novtau.com/filaments/pla-tough-plus
+properties:
+  min_print_temperature: 190
+  max_print_temperature: 230
+  min_bed_temperature: 30
+  max_bed_temperature: 60
+  drying_temperature: 55
+  drying_time: 360

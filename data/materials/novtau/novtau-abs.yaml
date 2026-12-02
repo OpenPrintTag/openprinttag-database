@@ -1,0 +1,19 @@
+uuid: 5b907912-649d-59b6-bf88-1c800551091e
+slug: novtau-abs
+brand:
+  slug: novtau
+brand_specific_id: abs
+name: ABS
+class: FFF
+type: ABS
+abbreviation: ABS
+url: https://novtau.com/filaments/abs
+tags:
+- filtration_recommended
+properties:
+  min_print_temperature: 245
+  max_print_temperature: 265
+  min_bed_temperature: 90
+  max_bed_temperature: 100
+  drying_temperature: 70
+  drying_time: 360

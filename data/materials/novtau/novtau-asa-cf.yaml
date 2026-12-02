@@ -1,0 +1,22 @@
+uuid: 15272f15-647b-588c-9dea-6c58c587adb0
+slug: novtau-asa-cf
+brand:
+  slug: novtau
+brand_specific_id: asa-cf
+name: ASA-CF
+class: FFF
+type: ASA
+abbreviation: ASA-CF
+url: https://novtau.com/filaments/asa-cf
+tags:
+- contains_carbon_fiber
+- abrasive
+- uv_resistant
+- filtration_recommended
+properties:
+  min_print_temperature: 260
+  max_print_temperature: 280
+  min_bed_temperature: 90
+  max_bed_temperature: 100
+  drying_temperature: 90
+  drying_time: 360
