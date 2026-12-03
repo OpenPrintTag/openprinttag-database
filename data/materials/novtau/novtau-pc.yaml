@@ -8,8 +8,6 @@ class: FFF
 type: PC
 abbreviation: PC
 url: https://novtau.com/filaments/pc
-tags:
-- high_temperature
 properties:
   min_print_temperature: 250
   max_print_temperature: 270
