@@ -1,0 +1,16 @@
+uuid: 9c04996b-d7a4-5e0c-9a2f-be73b4237a0f
+slug: novtau-tpu-72d
+brand:
+  slug: novtau
+brand_specific_id: tpu-72d
+name: TPU 72D
+class: FFF
+type: TPU
+abbreviation: TPU
+url: https://novtau.com/filaments/tpu-72d
+properties:
+  min_print_temperature: 225
+  max_print_temperature: 250
+  min_bed_temperature: 45
+  max_bed_temperature: 65
+  hardness_shore_d: 72

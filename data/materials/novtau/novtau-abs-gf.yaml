@@ -1,0 +1,21 @@
+uuid: 63aa03f2-d444-55f0-be6e-2bd5f03ab1b9
+slug: novtau-abs-gf
+brand:
+  slug: novtau
+brand_specific_id: abs-gf
+name: ABS-GF
+class: FFF
+type: ABS
+abbreviation: ABSGF
+url: https://novtau.com/filaments/abs-gf
+tags:
+- contains_glass_fiber
+- abrasive
+- filtration_recommended
+properties:
+  min_print_temperature: 240
+  max_print_temperature: 280
+  min_bed_temperature: 80
+  max_bed_temperature: 100
+  drying_temperature: 80
+  drying_time: 480

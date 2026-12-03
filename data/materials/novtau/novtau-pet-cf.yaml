@@ -1,0 +1,20 @@
+uuid: 92d6a57d-e0ac-56be-9475-07bf0db39351
+slug: novtau-pet-cf
+brand:
+  slug: novtau
+brand_specific_id: pet-cf
+name: PET-CF
+class: FFF
+type: PET
+abbreviation: PETCF
+url: https://novtau.com/filaments/pet-cf
+tags:
+- contains_carbon_fiber
+- abrasive
+properties:
+  min_print_temperature: 270
+  max_print_temperature: 300
+  min_bed_temperature: 70
+  max_bed_temperature: 80
+  drying_temperature: 100
+  drying_time: 600

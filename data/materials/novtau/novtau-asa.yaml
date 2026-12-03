@@ -1,0 +1,20 @@
+uuid: 89272374-df0c-5379-b8c0-48abcfc7e5a4
+slug: novtau-asa
+brand:
+  slug: novtau
+brand_specific_id: asa
+name: ASA
+class: FFF
+type: ASA
+abbreviation: ASA
+url: https://novtau.com/filaments/asa
+tags:
+- uv_resistant
+- filtration_recommended
+properties:
+  min_print_temperature: 230
+  max_print_temperature: 260
+  min_bed_temperature: 75
+  max_bed_temperature: 95
+  drying_temperature: 70
+  drying_time: 420
