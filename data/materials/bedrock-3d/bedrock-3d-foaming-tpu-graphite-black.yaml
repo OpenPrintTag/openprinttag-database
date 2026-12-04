@@ -1,0 +1,17 @@
+uuid: 73e2b588-a88a-5c14-a35a-7fecd877804f
+slug: bedrock-3d-foaming-tpu-graphite-black
+brand:
+  slug: bedrock-3d
+name: Foaming TPU Graphite Black
+class: FFF
+type: TPU
+abbreviation: TPU
+tags:
+- foaming
+- matte
+properties:
+  density: 1.133
+  min_print_temperature: 240
+  max_print_temperature: 260
+  max_bed_temperature: 30
+  min_nozzle_diameter: 0.6
