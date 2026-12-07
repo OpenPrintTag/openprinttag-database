@@ -1,10 +1,11 @@
-uuid: bf813c08-cafb-52a8-b80f-43a952479427
+uuid: d1f5c344-34f9-5f4b-acbc-ee99f29a53d3
 slug: buddy3d-petg-white-1000-spool
 class: FFF
 material:
   slug: buddy3d-petg-white
 nominal_netto_full_weight: 1000
-gtin: 8594173673106
+gtin: 8594173674127
 container:
   slug: buddy3d-spool-1kg
 filament_diameter: 1.75
+nominal_full_length: 326370
