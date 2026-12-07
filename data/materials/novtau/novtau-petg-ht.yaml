@@ -1,0 +1,17 @@
+uuid: 219b90f8-57f0-51d9-a718-8290f6a0e85b
+slug: novtau-petg-ht
+brand:
+  slug: novtau
+brand_specific_id: petg-ht
+name: PETG HT
+class: FFF
+type: PETG
+abbreviation: PETG
+url: https://novtau.com/filaments/petg-ht
+tags:
+- high_temperature
+properties:
+  min_print_temperature: 250
+  max_print_temperature: 275
+  min_bed_temperature: 80
+  max_bed_temperature: 95

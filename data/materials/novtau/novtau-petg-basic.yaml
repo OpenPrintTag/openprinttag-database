@@ -1,0 +1,18 @@
+uuid: cb382ea9-2287-5648-8ba8-ea4534f68346
+slug: novtau-petg-basic
+brand:
+  slug: novtau
+brand_specific_id: petg-basic
+name: PETG Basic
+class: FFF
+type: PETG
+abbreviation: PETG
+url: https://novtau.com/filaments/petg-basic
+properties:
+  density: 1.27
+  min_print_temperature: 240
+  max_print_temperature: 270
+  min_bed_temperature: 65
+  max_bed_temperature: 75
+  drying_temperature: 65
+  drying_time: 480

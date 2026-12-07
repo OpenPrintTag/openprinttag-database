@@ -1,0 +1,16 @@
+uuid: 3a5be217-edcf-5da6-ba60-05c547300cf7
+slug: novtau-tpu-85a
+brand:
+  slug: novtau
+brand_specific_id: tpu-85a
+name: TPU 85A
+class: FFF
+type: TPU
+abbreviation: TPU
+url: https://novtau.com/filaments/tpu-85a
+properties:
+  min_print_temperature: 210
+  max_print_temperature: 235
+  min_bed_temperature: 35
+  max_bed_temperature: 60
+  hardness_shore_a: 85

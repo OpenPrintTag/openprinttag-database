@@ -1,0 +1,19 @@
+uuid: cdf8dee3-5bfb-5e09-b583-8fb1f7acb812
+slug: novtau-pla-silk-plus
+brand:
+  slug: novtau
+brand_specific_id: pla-silk-plus
+name: PLA Silk+
+class: FFF
+type: PLA
+abbreviation: PLA
+url: https://novtau.com/filaments/pla-silk-plus
+tags:
+- silk
+properties:
+  min_print_temperature: 190
+  max_print_temperature: 230
+  min_bed_temperature: 25
+  max_bed_temperature: 60
+  drying_temperature: 55
+  drying_time: 360

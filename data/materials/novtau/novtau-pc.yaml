@@ -1,0 +1,17 @@
+uuid: 23dd51f7-1888-5848-a0fe-7ecffdab6853
+slug: novtau-pc
+brand:
+  slug: novtau
+brand_specific_id: pc
+name: PC
+class: FFF
+type: PC
+abbreviation: PC
+url: https://novtau.com/filaments/pc
+properties:
+  min_print_temperature: 250
+  max_print_temperature: 270
+  min_bed_temperature: 90
+  max_bed_temperature: 105
+  drying_temperature: 75
+  drying_time: 360

@@ -1,0 +1,15 @@
+uuid: a9626610-b5cc-532a-980d-12905fb37bef
+slug: novtau-pom
+brand:
+  slug: novtau
+brand_specific_id: pom
+name: POM
+class: FFF
+type: POM
+abbreviation: POM
+url: https://novtau.com/filaments/pom
+properties:
+  min_print_temperature: 215
+  max_print_temperature: 240
+  min_bed_temperature: 100
+  max_bed_temperature: 120

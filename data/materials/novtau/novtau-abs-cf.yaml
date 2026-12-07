@@ -1,0 +1,19 @@
+uuid: 2171f718-ad59-54fc-ab24-c719a419d34b
+slug: novtau-abs-cf
+brand:
+  slug: novtau
+brand_specific_id: abs-cf
+name: ABS-CF
+class: FFF
+type: ABS
+abbreviation: ABSCF
+url: https://novtau.com/filaments/abs-cf
+tags:
+- contains_carbon_fiber
+- abrasive
+- filtration_recommended
+properties:
+  min_print_temperature: 250
+  max_print_temperature: 275
+  min_bed_temperature: 90
+  max_bed_temperature: 110
