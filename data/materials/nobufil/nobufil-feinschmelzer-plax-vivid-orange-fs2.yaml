@@ -1,0 +1,21 @@
+uuid: '6542c598-bc6b-5d9e-aae2-48af02e0b685'
+slug: nobufil-feinschmelzer-plax-vivid-orange-fs2
+brand:
+  slug: nobufil
+name: Feinschmelzer PLAx Vivid Orange FS2
+class: FFF
+type: PLA
+abbreviation: PLA
+url: 'https://www.nobufil.com/product-page/feinschmelzer-plax-vivid-orange'
+primary_color:
+  color_rgba: '#f57238ff'
+tags:
+- recycled
+properties:
+  min_print_temperature: 215
+  max_print_temperature: 235
+  min_bed_temperature: 55
+  max_bed_temperature: 75
+  drying_temperature: 50
+  drying_time: 180
+  density: 1.19

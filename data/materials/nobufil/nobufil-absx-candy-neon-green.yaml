@@ -6,12 +6,22 @@ name: ABSx Candy Neon Green
 class: FFF
 type: ABS
 abbreviation: ABS
+url: 'https://www.nobufil.com/product-page/abs-filament-candy-neon-green'
 primary_color:
   color_rgba: '#06b100ff'
 tags:
 - filtration_recommended
 - neon
+- translucent
+- recycled
 photos:
 - url: https://files.openprinttag.org/nobufil/nobufil-absx-candy-neon-green/738fc562c689.png
   type: unspecified
-properties: {}
+properties:
+  min_print_temperature: 250
+  max_print_temperature: 270
+  min_bed_temperature: 90
+  max_bed_temperature: 110
+  drying_temperature: 60
+  drying_time: 180
+  density: 1.08

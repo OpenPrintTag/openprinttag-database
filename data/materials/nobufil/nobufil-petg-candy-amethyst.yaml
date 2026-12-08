@@ -1,0 +1,22 @@
+uuid: '1a261dd5-d4be-5d7e-ad3d-2dacd02c668c'
+slug: nobufil-petg-candy-amethyst
+brand:
+  slug: nobufil
+name: PETG Candy Amethyst
+class: FFF
+type: PETG
+abbreviation: PETG
+url: 'https://www.nobufil.com/product-page/petg-filament-candy-amethyst'
+primary_color:
+  color_rgba: '#433084ff'
+tags:
+- translucent
+- recycled
+properties:
+  min_print_temperature: 225
+  max_print_temperature: 245
+  min_bed_temperature: 65
+  max_bed_temperature: 85
+  drying_temperature: 60
+  drying_time: 180
+  density: 1.27

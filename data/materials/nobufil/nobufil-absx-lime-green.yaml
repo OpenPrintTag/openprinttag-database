@@ -6,11 +6,20 @@ name: ABSx Lime Green
 class: FFF
 type: ABS
 abbreviation: ABS
+url: 'https://www.nobufil.com/product-page/abs-filament-lime-green'
 primary_color:
   color_rgba: '#9aed51ff'
 tags:
 - filtration_recommended
+- recycled
 photos:
 - url: https://files.openprinttag.org/nobufil/nobufil-absx-lime-green/b234426adabf.png
   type: unspecified
-properties: {}
+properties:
+  min_print_temperature: 250
+  max_print_temperature: 270
+  min_bed_temperature: 90
+  max_bed_temperature: 110
+  drying_temperature: 60
+  drying_time: 180
+  density: 1.08

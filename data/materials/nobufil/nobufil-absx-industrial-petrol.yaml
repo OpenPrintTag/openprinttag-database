@@ -1,0 +1,22 @@
+uuid: c6d72919-ccc9-5d0b-abb4-d9f9a7837b82
+slug: nobufil-absx-industrial-petrol
+brand:
+  slug: nobufil
+name: ABSx Industrial Petrol
+class: FFF
+type: ABS
+abbreviation: ABS
+url: 'https://www.nobufil.com/product-page/abs-filament-industrial-petrol'
+primary_color:
+  color_rgba: '#294c69ff'
+tags:
+- filtration_recommended
+- recycled
+properties:
+  min_print_temperature: 250
+  max_print_temperature: 270
+  min_bed_temperature: 90
+  max_bed_temperature: 110
+  drying_temperature: 60
+  drying_time: 180
+  density: 1.08

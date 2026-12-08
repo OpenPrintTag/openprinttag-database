@@ -13,7 +13,15 @@ tags:
 - glow_in_the_dark
 - abrasive
 - illuminescent_color_change
+- recycled
 photos:
 - url: https://files.openprinttag.org/nobufil/nobufil-glow-in-the-dark-blue-petg/8dd9dc45f9b3.png
   type: unspecified
-properties: {}
+properties:
+  min_print_temperature: 225
+  max_print_temperature: 245
+  min_bed_temperature: 65
+  max_bed_temperature: 85
+  drying_temperature: 60
+  drying_time: 180
+  density: 1.27

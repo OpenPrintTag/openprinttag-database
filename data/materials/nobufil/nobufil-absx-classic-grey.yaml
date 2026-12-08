@@ -1,0 +1,22 @@
+uuid: dc02319d-42d7-596f-b65d-cb45fe68442f
+slug: nobufil-absx-classic-grey
+brand:
+  slug: nobufil
+name: ABSx Classic Grey
+class: FFF
+type: ABS
+abbreviation: ABS
+url: 'https://www.nobufil.com/product-page/abs-filament-classic-grey'
+primary_color:
+  color_rgba: '#c0d3dcff'
+tags:
+- filtration_recommended
+- recycled
+properties:
+  min_print_temperature: 250
+  max_print_temperature: 270
+  min_bed_temperature: 90
+  max_bed_temperature: 110
+  drying_temperature: 60
+  drying_time: 180
+  density: 1.08

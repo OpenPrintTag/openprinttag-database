@@ -6,12 +6,21 @@ name: PETG CF Dark Blue
 class: FFF
 type: PETG
 abbreviation: PETG
+url: 'https://www.nobufil.com/product-page/petg-cf-filament-dark-blue'
 primary_color:
   color_rgba: '#375680ff'
 tags:
 - contains_carbon_fiber
 - abrasive
+- recycled
 photos:
 - url: https://files.openprinttag.org/nobufil/nobufil-petg-cf-dark-blue/2833eed33959.png
   type: unspecified
-properties: {}
+properties:
+  min_print_temperature: 245
+  max_print_temperature: 265
+  min_bed_temperature: 70
+  max_bed_temperature: 90
+  drying_temperature: 60
+  drying_time: 180
+  density: 1.34

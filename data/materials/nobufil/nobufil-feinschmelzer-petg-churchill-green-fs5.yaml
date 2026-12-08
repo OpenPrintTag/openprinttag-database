@@ -1,0 +1,21 @@
+uuid: '9dbb0a2f-5c95-5c88-b31c-6384cac79393'
+slug: nobufil-feinschmelzer-petg-churchill-green-fs5
+brand:
+  slug: nobufil
+name: Feinschmelzer PETG Churchill Green FS5
+class: FFF
+type: PETG
+abbreviation: PETG
+url: 'https://www.nobufil.com/product-page/feinschmelzer-petg-churchill-green-fs5-filament-1-kg-1-75-mm'
+primary_color:
+  color_rgba: '#1f2a21ff'
+tags:
+- recycled
+properties:
+  min_print_temperature: 225
+  max_print_temperature: 245
+  min_bed_temperature: 65
+  max_bed_temperature: 85
+  drying_temperature: 60
+  drying_time: 180
+  density: 1.27

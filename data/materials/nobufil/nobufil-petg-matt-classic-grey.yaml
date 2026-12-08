@@ -1,0 +1,22 @@
+uuid: f8bd2610-b12a-56e6-afee-fee259ee1415
+slug: nobufil-petg-matt-classic-grey
+brand:
+  slug: nobufil
+name: PETG Matt Classic Grey
+class: FFF
+type: PETG
+abbreviation: PETG
+url: 'https://www.nobufil.com/product-page/petg-filament-matt-classic-grey'
+primary_color:
+  color_rgba: '#bfc2bdff'
+tags:
+- matte
+- recycled
+properties:
+  min_print_temperature: 225
+  max_print_temperature: 245
+  min_bed_temperature: 65
+  max_bed_temperature: 85
+  drying_temperature: 60
+  drying_time: 180
+  density: 1.27

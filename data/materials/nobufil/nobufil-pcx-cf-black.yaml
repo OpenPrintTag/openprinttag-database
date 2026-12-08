@@ -1,0 +1,24 @@
+uuid: '4d0e03a1-6f3d-50b7-85d1-b7cdb94eda6c'
+slug: nobufil-pcx-cf-black
+brand:
+  slug: nobufil
+name: PCx CF Black
+class: FFF
+type: PC
+abbreviation: PC
+url: 'https://www.nobufil.com/product-page/pc-cf-filament-black'
+primary_color:
+  color_rgba: '#454648ff'
+tags:
+- contains_carbon_fiber
+- abrasive
+- filtration_recommended
+- recycled
+properties:
+  min_print_temperature: 275
+  max_print_temperature: 295
+  min_bed_temperature: 100
+  max_bed_temperature: 120
+  drying_temperature: 80
+  drying_time: 240
+  density: 1.23

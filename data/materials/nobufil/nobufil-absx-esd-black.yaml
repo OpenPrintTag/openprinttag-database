@@ -1,0 +1,23 @@
+uuid: '14eebb95-8e1e-5da6-b26b-c0d6b7364500'
+slug: nobufil-absx-esd-black
+brand:
+  slug: nobufil
+name: ABSx ESD Black
+class: FFF
+type: ABS
+abbreviation: ABS
+url: 'https://www.nobufil.com/product-page/abs-esd-filament-black'
+primary_color:
+  color_rgba: '#2f3844ff'
+tags:
+- esd_safe
+- filtration_recommended
+- recycled
+properties:
+  min_print_temperature: 250
+  max_print_temperature: 270
+  min_bed_temperature: 90
+  max_bed_temperature: 110
+  drying_temperature: 60
+  drying_time: 180
+  density: 1.07

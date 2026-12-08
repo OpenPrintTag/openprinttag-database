@@ -6,9 +6,20 @@ name: PETG Silver
 class: FFF
 type: PETG
 abbreviation: PETG
+url: 'https://www.nobufil.com/product-page/petg-filament-silver'
 primary_color:
   color_rgba: '#a8b0bdff'
+tags:
+- imitates_metal
+- recycled
 photos:
 - url: https://files.openprinttag.org/nobufil/nobufil-petg-silver/10221a90f8c0.png
   type: unspecified
-properties: {}
+properties:
+  min_print_temperature: 225
+  max_print_temperature: 245
+  min_bed_temperature: 65
+  max_bed_temperature: 85
+  drying_temperature: 60
+  drying_time: 180
+  density: 1.27

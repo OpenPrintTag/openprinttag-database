@@ -6,11 +6,21 @@ name: ABSx Candy Smoke Grey
 class: FFF
 type: ABS
 abbreviation: ABS
+url: 'https://www.nobufil.com/product-page/abs-filament-candy-smoke-grey'
 primary_color:
   color_rgba: '#40382dff'
 tags:
 - filtration_recommended
+- translucent
+- recycled
 photos:
 - url: https://files.openprinttag.org/nobufil/nobufil-absx-candy-smoke-grey/5206a83e544d.png
   type: unspecified
-properties: {}
+properties:
+  min_print_temperature: 250
+  max_print_temperature: 270
+  min_bed_temperature: 90
+  max_bed_temperature: 110
+  drying_temperature: 60
+  drying_time: 180
+  density: 1.08

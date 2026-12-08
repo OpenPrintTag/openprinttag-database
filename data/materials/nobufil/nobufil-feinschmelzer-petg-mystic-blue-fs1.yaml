@@ -1,0 +1,21 @@
+uuid: '29004cbb-355e-5485-9e1a-183639e61dc4'
+slug: nobufil-feinschmelzer-petg-mystic-blue-fs1
+brand:
+  slug: nobufil
+name: Feinschmelzer PETG Mystic Blue FS1
+class: FFF
+type: PETG
+abbreviation: PETG
+url: 'https://www.nobufil.com/product-page/feinschmelzer-petg-mystic-blue'
+primary_color:
+  color_rgba: '#3d535aff'
+tags:
+- recycled
+properties:
+  min_print_temperature: 225
+  max_print_temperature: 245
+  min_bed_temperature: 65
+  max_bed_temperature: 85
+  drying_temperature: 60
+  drying_time: 180
+  density: 1.27

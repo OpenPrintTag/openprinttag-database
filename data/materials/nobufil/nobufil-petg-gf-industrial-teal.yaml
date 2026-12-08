@@ -1,0 +1,23 @@
+uuid: '6adc2a00-cbe7-5ba0-95d8-3e614188aab0'
+slug: nobufil-petg-gf-industrial-teal
+brand:
+  slug: nobufil
+name: PETG GF Industrial Teal
+class: FFF
+type: PETG
+abbreviation: PETG
+url: 'https://www.nobufil.com/product-page/petg-gf-filament-industrial-teal'
+primary_color:
+  color_rgba: '#087995ff'
+tags:
+- contains_glass_fiber
+- abrasive
+- recycled
+properties:
+  min_print_temperature: 245
+  max_print_temperature: 265
+  min_bed_temperature: 70
+  max_bed_temperature: 90
+  drying_temperature: 60
+  drying_time: 180
+  density: 1.36

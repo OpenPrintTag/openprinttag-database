@@ -1,0 +1,22 @@
+uuid: bddeafa4-e1ac-52d7-9c91-089f6b46280f
+slug: nobufil-petg-matt-industrial-blue
+brand:
+  slug: nobufil
+name: PETG Matt Industrial Blue
+class: FFF
+type: PETG
+abbreviation: PETG
+url: 'https://www.nobufil.com/product-page/petg-filament-matt-industrial-blue'
+primary_color:
+  color_rgba: '#18539cff'
+tags:
+- matte
+- recycled
+properties:
+  min_print_temperature: 225
+  max_print_temperature: 245
+  min_bed_temperature: 65
+  max_bed_temperature: 85
+  drying_temperature: 60
+  drying_time: 180
+  density: 1.27

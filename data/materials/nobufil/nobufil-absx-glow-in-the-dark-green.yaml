@@ -13,7 +13,15 @@ tags:
 - glow_in_the_dark
 - abrasive
 - filtration_recommended
+- recycled
 photos:
 - url: https://files.openprinttag.org/nobufil/nobufil-absx-glow-in-the-dark-green/12dabfba0972.png
   type: unspecified
-properties: {}
+properties:
+  min_print_temperature: 250
+  max_print_temperature: 270
+  min_bed_temperature: 90
+  max_bed_temperature: 110
+  drying_temperature: 60
+  drying_time: 180
+  density: 1.08

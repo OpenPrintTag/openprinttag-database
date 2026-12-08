@@ -14,7 +14,15 @@ tags:
 - abrasive
 - filtration_recommended
 - illuminescent_color_change
+- recycled
 photos:
 - url: https://files.openprinttag.org/nobufil/nobufil-absx-glow-in-the-dark-blue/bc38323c2fe2.png
   type: unspecified
-properties: {}
+properties:
+  min_print_temperature: 250
+  max_print_temperature: 270
+  min_bed_temperature: 90
+  max_bed_temperature: 110
+  drying_temperature: 60
+  drying_time: 180
+  density: 1.08
