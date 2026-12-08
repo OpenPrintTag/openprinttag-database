@@ -1,0 +1,22 @@
+uuid: e2456dec-78e4-55c0-bdb0-af5da4479faf
+slug: nobufil-feinschmelzer-petg-sterling-silver-fs3
+brand:
+  slug: nobufil
+name: Feinschmelzer PETG Sterling Silver FS3
+class: FFF
+type: PETG
+abbreviation: PETG
+url: 'https://www.nobufil.com/product-page/feinschmelzer-petg-sterling-silver'
+primary_color:
+  color_rgba: '#848486ff'
+tags:
+- imitates_metal
+- recycled
+properties:
+  min_print_temperature: 225
+  max_print_temperature: 245
+  min_bed_temperature: 65
+  max_bed_temperature: 85
+  drying_temperature: 60
+  drying_time: 180
+  density: 1.27

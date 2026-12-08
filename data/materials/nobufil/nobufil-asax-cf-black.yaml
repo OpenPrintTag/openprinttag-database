@@ -6,12 +6,22 @@ name: ASAx CF Black
 class: FFF
 type: ASA
 abbreviation: ASA
+url: 'https://www.nobufil.com/product-page/asa-cf-filament-black'
 primary_color:
   color_rgba: '#000000ff'
 tags:
 - contains_carbon_fiber
 - abrasive
+- filtration_recommended
+- recycled
 photos:
 - url: https://files.openprinttag.org/nobufil/nobufil-asax-cf-black/39fb11801ab3.png
   type: unspecified
-properties: {}
+properties:
+  min_print_temperature: 270
+  max_print_temperature: 290
+  min_bed_temperature: 100
+  max_bed_temperature: 120
+  drying_temperature: 60
+  drying_time: 180
+  density: 1.07

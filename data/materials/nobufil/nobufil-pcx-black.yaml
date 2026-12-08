@@ -1,0 +1,22 @@
+uuid: e91e50b1-1079-56b7-bdae-2e9c2f3ee642
+slug: nobufil-pcx-black
+brand:
+  slug: nobufil
+name: PCx Black
+class: FFF
+type: PC
+abbreviation: PC
+url: 'https://www.nobufil.com/product-page/pc-filament-black'
+primary_color:
+  color_rgba: '#333337ff'
+tags:
+- filtration_recommended
+- recycled
+properties:
+  min_print_temperature: 275
+  max_print_temperature: 295
+  min_bed_temperature: 100
+  max_bed_temperature: 120
+  drying_temperature: 80
+  drying_time: 240
+  density: 1.21

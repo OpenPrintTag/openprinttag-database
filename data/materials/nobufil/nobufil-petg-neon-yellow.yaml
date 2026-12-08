@@ -6,11 +6,20 @@ name: PETG Neon Yellow
 class: FFF
 type: PETG
 abbreviation: PETG
+url: 'https://www.nobufil.com/product-page/petg-filament-neon-yellow'
 primary_color:
   color_rgba: '#e4ff33ff'
 tags:
 - neon
+- recycled
 photos:
 - url: https://files.openprinttag.org/nobufil/nobufil-petg-neon-yellow/b83f66b3a35b.png
   type: unspecified
-properties: {}
+properties:
+  min_print_temperature: 225
+  max_print_temperature: 245
+  min_bed_temperature: 65
+  max_bed_temperature: 85
+  drying_temperature: 60
+  drying_time: 180
+  density: 1.27

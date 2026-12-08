@@ -6,12 +6,21 @@ name: PCTG CF Black
 class: FFF
 type: PCTG
 abbreviation: PCTG
+url: 'https://www.nobufil.com/product-page/pctg-cf-filament-black'
 primary_color:
   color_rgba: '#2c2c2cff'
 tags:
 - contains_carbon_fiber
 - abrasive
+- recycled
 photos:
 - url: https://files.openprinttag.org/nobufil/nobufil-pctg-cf-black/cb19c3a7be9d.png
   type: unspecified
-properties: {}
+properties:
+  min_print_temperature: 255
+  max_print_temperature: 275
+  min_bed_temperature: 75
+  max_bed_temperature: 95
+  drying_temperature: 60
+  drying_time: 180
+  density: 1.28

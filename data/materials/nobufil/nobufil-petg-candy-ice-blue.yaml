@@ -1,0 +1,22 @@
+uuid: c32f318f-04a5-5a68-bd52-a3ad87aafe9f
+slug: nobufil-petg-candy-ice-blue
+brand:
+  slug: nobufil
+name: PETG Candy Ice Blue
+class: FFF
+type: PETG
+abbreviation: PETG
+url: 'https://www.nobufil.com/product-page/petg-filament-candy-ice-blue'
+primary_color:
+  color_rgba: '#0c667bff'
+tags:
+- translucent
+- recycled
+properties:
+  min_print_temperature: 225
+  max_print_temperature: 245
+  min_bed_temperature: 65
+  max_bed_temperature: 85
+  drying_temperature: 60
+  drying_time: 180
+  density: 1.27

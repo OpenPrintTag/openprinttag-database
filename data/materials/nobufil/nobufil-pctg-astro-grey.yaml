@@ -1,0 +1,21 @@
+uuid: '1f184517-fc09-5ec1-8cc4-c7c282531932'
+slug: nobufil-pctg-astro-grey
+brand:
+  slug: nobufil
+name: PCTG Astro Grey
+class: FFF
+type: PCTG
+abbreviation: PCTG
+url: 'https://www.nobufil.com/product-page/pctg-filament-astro-grey'
+primary_color:
+  color_rgba: '#3d4b55ff'
+tags:
+- recycled
+properties:
+  min_print_temperature: 245
+  max_print_temperature: 265
+  min_bed_temperature: 75
+  max_bed_temperature: 95
+  drying_temperature: 60
+  drying_time: 180
+  density: 1.23

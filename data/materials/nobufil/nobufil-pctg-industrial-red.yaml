@@ -1,0 +1,21 @@
+uuid: '3e2305dd-c4c9-5eff-80ed-5acb8df59842'
+slug: nobufil-pctg-industrial-red
+brand:
+  slug: nobufil
+name: PCTG Industrial Red
+class: FFF
+type: PCTG
+abbreviation: PCTG
+url: 'https://www.nobufil.com/product-page/pctg-filament-industrial-red'
+primary_color:
+  color_rgba: '#bb0c13ff'
+tags:
+- recycled
+properties:
+  min_print_temperature: 245
+  max_print_temperature: 265
+  min_bed_temperature: 75
+  max_bed_temperature: 95
+  drying_temperature: 60
+  drying_time: 180
+  density: 1.23

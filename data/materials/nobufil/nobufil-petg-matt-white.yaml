@@ -1,0 +1,22 @@
+uuid: '4df5166f-3dbc-57a3-8d62-1dd2afbf1ea3'
+slug: nobufil-petg-matt-white
+brand:
+  slug: nobufil
+name: PETG Matt White
+class: FFF
+type: PETG
+abbreviation: PETG
+url: 'https://www.nobufil.com/product-page/petg-filament-matt-white'
+primary_color:
+  color_rgba: '#d6d2c7ff'
+tags:
+- matte
+- recycled
+properties:
+  min_print_temperature: 225
+  max_print_temperature: 245
+  min_bed_temperature: 65
+  max_bed_temperature: 85
+  drying_temperature: 60
+  drying_time: 180
+  density: 1.27

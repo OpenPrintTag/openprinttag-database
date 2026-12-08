@@ -1,0 +1,22 @@
+uuid: '3a0b9cc9-a44e-5d60-bb2e-06bebf38dd48'
+slug: nobufil-absx-baby-blue
+brand:
+  slug: nobufil
+name: ABSx Baby Blue
+class: FFF
+type: ABS
+abbreviation: ABS
+url: 'https://www.nobufil.com/product-page/abs-filament-baby-blue'
+primary_color:
+  color_rgba: '#45b0f5ff'
+tags:
+- filtration_recommended
+- recycled
+properties:
+  min_print_temperature: 250
+  max_print_temperature: 270
+  min_bed_temperature: 90
+  max_bed_temperature: 110
+  drying_temperature: 60
+  drying_time: 180
+  density: 1.08

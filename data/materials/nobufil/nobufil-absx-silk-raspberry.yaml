@@ -1,0 +1,23 @@
+uuid: fcff3ea1-879e-5ad9-b840-f31c054c99de
+slug: nobufil-absx-silk-raspberry
+brand:
+  slug: nobufil
+name: ABSx Silk Raspberry
+class: FFF
+type: ABS
+abbreviation: ABS
+url: 'https://www.nobufil.com/product-page/abs-filament-silk-raspberry'
+primary_color:
+  color_rgba: '#b71b4fff'
+tags:
+- silk
+- filtration_recommended
+- recycled
+properties:
+  min_print_temperature: 250
+  max_print_temperature: 270
+  min_bed_temperature: 90
+  max_bed_temperature: 110
+  drying_temperature: 60
+  drying_time: 180
+  density: 1.08

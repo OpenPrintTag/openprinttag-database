@@ -1,0 +1,21 @@
+uuid: '6391fea7-056b-50cf-bc89-5469c640ef8c'
+slug: nobufil-feinschmelzer-petg-oxford-caramel-fs13
+brand:
+  slug: nobufil
+name: Feinschmelzer PETG Oxford Caramel FS13
+class: FFF
+type: PETG
+abbreviation: PETG
+url: 'https://www.nobufil.com/product-page/feinschmelzer-petg-oxford-caramel'
+primary_color:
+  color_rgba: '#d5832fff'
+tags:
+- recycled
+properties:
+  min_print_temperature: 225
+  max_print_temperature: 245
+  min_bed_temperature: 65
+  max_bed_temperature: 85
+  drying_temperature: 60
+  drying_time: 180
+  density: 1.27

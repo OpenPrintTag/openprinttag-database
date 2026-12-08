@@ -6,12 +6,21 @@ name: ABSx Matt Desert Sand
 class: FFF
 type: ABS
 abbreviation: ABS
+url: 'https://www.nobufil.com/product-page/abs-filament-matt-desert-sand'
 primary_color:
   color_rgba: '#e2c077ff'
 tags:
 - matte
 - filtration_recommended
+- recycled
 photos:
 - url: https://files.openprinttag.org/nobufil/nobufil-absx-matt-desert-sand/7df573e85d3c.png
   type: unspecified
-properties: {}
+properties:
+  min_print_temperature: 250
+  max_print_temperature: 270
+  min_bed_temperature: 90
+  max_bed_temperature: 110
+  drying_temperature: 60
+  drying_time: 180
+  density: 1.08

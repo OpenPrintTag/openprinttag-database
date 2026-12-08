@@ -1,0 +1,22 @@
+uuid: '56d12898-bf70-565a-ab9a-8e1857ad711f'
+slug: nobufil-petg-candy-rose
+brand:
+  slug: nobufil
+name: PETG Candy Rosé
+class: FFF
+type: PETG
+abbreviation: PETG
+url: 'https://www.nobufil.com/product-page/petg-filament-candy-rose'
+primary_color:
+  color_rgba: '#945b5fff'
+tags:
+- translucent
+- recycled
+properties:
+  min_print_temperature: 225
+  max_print_temperature: 245
+  min_bed_temperature: 65
+  max_bed_temperature: 85
+  drying_temperature: 60
+  drying_time: 180
+  density: 1.27

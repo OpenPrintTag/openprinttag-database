@@ -1,0 +1,21 @@
+uuid: eef8c016-1d95-5699-9252-bffd9bf4bb4c
+slug: nobufil-feinschmelzer-petg-imperial-ruby-fs4
+brand:
+  slug: nobufil
+name: Feinschmelzer PETG Imperial Ruby FS4
+class: FFF
+type: PETG
+abbreviation: PETG
+url: 'https://www.nobufil.com/product-page/kopie-von-feinschmelzer-petg-imperial-ruby-fs4-filament-1-kg-1-75-mm'
+primary_color:
+  color_rgba: '#4e0d21ff'
+tags:
+- recycled
+properties:
+  min_print_temperature: 225
+  max_print_temperature: 245
+  min_bed_temperature: 65
+  max_bed_temperature: 85
+  drying_temperature: 60
+  drying_time: 180
+  density: 1.27

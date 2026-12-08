@@ -6,11 +6,21 @@ name: ABSx Stainless Steel
 class: FFF
 type: ABS
 abbreviation: ABS
+url: 'https://www.nobufil.com/product-page/abs-filament-stainless-steel'
 primary_color:
   color_rgba: '#55657cff'
 tags:
 - filtration_recommended
+- imitates_metal
+- recycled
 photos:
 - url: https://files.openprinttag.org/nobufil/nobufil-absx-stainless-steel/c2731abbdb44.png
   type: unspecified
-properties: {}
+properties:
+  min_print_temperature: 250
+  max_print_temperature: 270
+  min_bed_temperature: 90
+  max_bed_temperature: 110
+  drying_temperature: 60
+  drying_time: 180
+  density: 1.08
