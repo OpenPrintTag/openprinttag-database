@@ -1,0 +1,26 @@
+uuid: 206cbdc2-0ab0-5c9b-8746-506517f03868
+slug: prusament-pla-anniversary-le-2026
+brand:
+  slug: prusament
+class: FFF
+type: PLA
+name: PLA Anniversary LE 2026
+abbreviation: PLA
+properties:
+  density: 1.37
+  min_print_temperature: 215
+  max_print_temperature: 235
+  preheat_temperature: 170
+  min_bed_temperature: 40
+  max_bed_temperature: 60
+  chamber_temperature: 20
+  min_chamber_temperature: 18
+  max_chamber_temperature: 40
+primary_color:
+  color_rgba: '#fc8403ff'
+tags:
+- filtration_recommended
+- abrasive
+- glow_in_the_dark
+- industrially_compostable
+- limited_edition
