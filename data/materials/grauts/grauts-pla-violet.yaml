@@ -1,0 +1,17 @@
+uuid: e338ee52-559f-536a-8cb9-d972def51893
+slug: grauts-pla-violet
+brand:
+  slug: grauts
+name: "PLA Violet"
+class: FFF
+type: PLA
+abbreviation: PLA
+primary_color:
+  color_rgba: "#672c84ff"
+properties:
+  min_print_temperature: 190
+  max_print_temperature: 210
+  min_bed_temperature: 0
+  max_bed_temperature: 60
+  drying_temperature: 50
+  drying_time: 120

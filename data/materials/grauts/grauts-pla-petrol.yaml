@@ -1,0 +1,17 @@
+uuid: 39efd298-1c01-590f-a6de-6c64838edefd
+slug: grauts-pla-petrol
+brand:
+  slug: grauts
+name: "PLA Petrol"
+class: FFF
+type: PLA
+abbreviation: PLA
+primary_color:
+  color_rgba: "#003f52ff"
+properties:
+  min_print_temperature: 190
+  max_print_temperature: 210
+  min_bed_temperature: 0
+  max_bed_temperature: 60
+  drying_temperature: 50
+  drying_time: 120

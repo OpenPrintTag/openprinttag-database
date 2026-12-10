@@ -1,0 +1,17 @@
+uuid: 8cece187-c685-5816-b6db-2243032164e4
+slug: grauts-pla-sky-blue
+brand:
+  slug: grauts
+name: "PLA Sky Blue"
+class: FFF
+type: PLA
+abbreviation: PLA
+primary_color:
+  color_rgba: "#2472d2ff"
+properties:
+  min_print_temperature: 190
+  max_print_temperature: 210
+  min_bed_temperature: 0
+  max_bed_temperature: 60
+  drying_temperature: 50
+  drying_time: 120
