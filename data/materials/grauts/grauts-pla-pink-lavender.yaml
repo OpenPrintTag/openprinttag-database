@@ -1,0 +1,20 @@
+uuid: 2c4466c4-5f8e-5dec-b891-76f60eada133
+slug: grauts-pla-pink-lavender
+brand:
+  slug: grauts
+name: "PLA Pink Lavender"
+class: FFF
+type: PLA
+abbreviation: PLA
+primary_color:
+  color_rgba: "#87619BFF"
+tags:
+  - easy_to_print
+properties:
+  diameter: 1.75
+  min_print_temperature: 190
+  max_print_temperature: 210
+  min_bed_temperature: 0
+  max_bed_temperature: 60
+  drying_temperature: 50
+  drying_time: 120

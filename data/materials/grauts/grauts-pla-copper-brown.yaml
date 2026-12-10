@@ -1,0 +1,20 @@
+uuid: a1bb266d-9bdf-53e0-9511-c573e8a805e2
+slug: grauts-pla-copper-brown
+brand:
+  slug: grauts
+name: "PLA Copper Brown"
+class: FFF
+type: PLA
+abbreviation: PLA
+primary_color:
+  color_rgba: "#9D4932FF"
+tags:
+  - easy_to_print
+properties:
+  diameter: 1.75
+  min_print_temperature: 190
+  max_print_temperature: 210
+  min_bed_temperature: 0
+  max_bed_temperature: 60
+  drying_temperature: 50
+  drying_time: 120

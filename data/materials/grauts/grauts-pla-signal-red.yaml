@@ -1,0 +1,20 @@
+uuid: 44937be7-44cf-502c-a911-3483efb700b0
+slug: grauts-pla-signal-red
+brand:
+  slug: grauts
+name: "PLA Signal Red"
+class: FFF
+type: PLA
+abbreviation: PLA
+primary_color:
+  color_rgba: "#B7161BFF"
+tags:
+  - easy_to_print
+properties:
+  diameter: 1.75
+  min_print_temperature: 190
+  max_print_temperature: 210
+  min_bed_temperature: 0
+  max_bed_temperature: 60
+  drying_temperature: 50
+  drying_time: 120

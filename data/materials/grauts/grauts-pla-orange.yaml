@@ -1,3 +1,4 @@
+uuid: 2e41b940-babc-5d04-b56a-8ef1c9a60402
 slug: grauts-pla-orange
 brand:
   slug: grauts
@@ -7,6 +8,8 @@ type: PLA
 abbreviation: PLA
 primary_color:
   color_rgba: "#F04323FF"
+tags:
+  - easy_to_print
 properties:
   diameter: 1.75
   min_print_temperature: 190
@@ -15,5 +18,3 @@ properties:
   max_bed_temperature: 60
   drying_temperature: 50
   drying_time: 120
-tags:
-  - easy_to_print

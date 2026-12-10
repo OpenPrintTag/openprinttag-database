@@ -1,0 +1,20 @@
+uuid: 3b429e33-1d3d-59ec-aedc-fb8e600b0932
+slug: grauts-pla-grey
+brand:
+  slug: grauts
+name: "PLA Grey"
+class: FFF
+type: PLA
+abbreviation: PLA
+primary_color:
+  color_rgba: "#A2A3A4FF"
+tags:
+  - easy_to_print
+properties:
+  diameter: 1.75
+  min_print_temperature: 190
+  max_print_temperature: 210
+  min_bed_temperature: 0
+  max_bed_temperature: 60
+  drying_temperature: 50
+  drying_time: 120

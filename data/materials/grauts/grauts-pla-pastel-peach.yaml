@@ -1,0 +1,20 @@
+uuid: 18368b33-6abe-5a3f-b9b5-11e9a810578e
+slug: grauts-pla-pastel-peach
+brand:
+  slug: grauts
+name: "PLA Pastel Peach"
+class: FFF
+type: PLA
+abbreviation: PLA
+primary_color:
+  color_rgba: "#C69879FF"
+tags:
+  - easy_to_print
+properties:
+  diameter: 1.75
+  min_print_temperature: 190
+  max_print_temperature: 210
+  min_bed_temperature: 0
+  max_bed_temperature: 60
+  drying_temperature: 50
+  drying_time: 120

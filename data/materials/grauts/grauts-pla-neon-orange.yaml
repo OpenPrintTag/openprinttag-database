@@ -1,12 +1,15 @@
+uuid: d7a9c6c1-e984-58b4-9916-6cd832a44e59
 slug: grauts-pla-neon-orange
 brand:
   slug: grauts
-name: "PLA Neon orange"
+name: "PLA Neon Orange"
 class: FFF
 type: PLA
 abbreviation: PLA
 primary_color:
   color_rgba: "#FE7B36FF"
+tags:
+  - easy_to_print
 properties:
   diameter: 1.75
   min_print_temperature: 190
@@ -15,5 +18,3 @@ properties:
   max_bed_temperature: 60
   drying_temperature: 50
   drying_time: 120
-tags:
-  - easy_to_print
