@@ -1,3 +1,4 @@
+uuid: fde6d3c0-b1f2-5dfe-a21e-912768db21b3
 slug: grauts-pla-beige
 brand:
   slug: grauts
@@ -6,14 +7,11 @@ class: FFF
 type: PLA
 abbreviation: PLA
 primary_color:
-  color_rgba: "#E3C896FF"
+  color_rgba: "#e3c896ff"
 properties:
-  diameter: 1.75
   min_print_temperature: 190
   max_print_temperature: 210
   min_bed_temperature: 0
   max_bed_temperature: 60
   drying_temperature: 50
   drying_time: 120
-tags:
-  - easy_to_print

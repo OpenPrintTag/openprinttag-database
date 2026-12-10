@@ -1,0 +1,17 @@
+uuid: 03565d95-733a-5d91-a643-8c27faacb72e
+slug: grauts-pla-white
+brand:
+  slug: grauts
+name: "PLA White"
+class: FFF
+type: PLA
+abbreviation: PLA
+primary_color:
+  color_rgba: "#d1d4d7ff"
+properties:
+  min_print_temperature: 190
+  max_print_temperature: 210
+  min_bed_temperature: 0
+  max_bed_temperature: 60
+  drying_temperature: 50
+  drying_time: 120
