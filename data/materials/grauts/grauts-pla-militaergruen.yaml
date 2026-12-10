@@ -1,0 +1,19 @@
+slug: grauts-pla-militaergruen
+brand:
+  slug: grauts
+name: "PLA Militärgrün"
+class: FFF
+type: PLA
+abbreviation: PLA
+primary_color:
+  color_rgba: "#51513FFF"
+properties:
+  diameter: 1.75
+  min_print_temperature: 190
+  max_print_temperature: 210
+  min_bed_temperature: 0
+  max_bed_temperature: 60
+  drying_temperature: 50
+  drying_time: 120
+tags:
+  - easy_to_print
