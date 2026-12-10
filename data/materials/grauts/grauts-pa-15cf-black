@@ -19,8 +19,6 @@ properties:
   drying_time: 300
   min_print_speed: 30
   max_print_speed: 60
-  min_chamber_temperature: 60
-  max_chamber_temperature: 80
   glass_transition_temperature: 75
   heat_deflection_temperature: 150
   tensile_strength: 157
