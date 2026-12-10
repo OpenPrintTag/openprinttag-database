@@ -1,0 +1,23 @@
+uuid: 3a33b34f-6dc3-5043-8be1-12a3b0436660
+slug: elegoo-petg-gf-black
+brand:
+  slug: elegoo
+name: PETG-GF Black
+class: FFF
+type: PETG
+abbreviation: PETG
+url: https://us.elegoo.com/products/petg-gf-filament-1-75mm-colored-1kg
+primary_color:
+  color_rgba: '#0c0908ff'
+tags:
+- abrasive
+- contains_glass_fiber
+properties:
+  min_print_temperature: 240
+  max_print_temperature: 270
+  min_bed_temperature: 65
+  max_bed_temperature: 75
+  density: 1.3
+  drying_temperature: 60
+  drying_time: 480
+  min_nozzle_diameter: 0.4
