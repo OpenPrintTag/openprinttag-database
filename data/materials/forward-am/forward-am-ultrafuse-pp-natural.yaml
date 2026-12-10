@@ -1,0 +1,20 @@
+uuid: ab54a5fc-82c7-55ea-9fe3-e3e8d625847a
+slug: forward-am-ultrafuse-pp-natural
+brand:
+  slug: forward-am
+name: 'Ultrafuse® PP Natural'
+class: FFF
+type: PP
+abbreviation: PP
+url: 'https://forward-am.com/material-portfolio/ultrafuse-filaments-for-fused-filaments-fabrication-fff/standard-filaments/ultrafuse-pp/'
+primary_color:
+  color_rgba: '#ece8dcff'
+tags:
+- without_pigments
+properties:
+  min_print_temperature: 220
+  max_print_temperature: 240
+  min_bed_temperature: 60
+  max_bed_temperature: 80
+  min_nozzle_diameter: 0.4
+  density: 0.91

@@ -1,0 +1,22 @@
+uuid: '743087f0-cc68-5ab6-b649-a6e1e5136db3'
+slug: forward-am-ultrafuse-bvoh-pro-natural
+brand:
+  slug: forward-am
+name: 'Ultrafuse® BVOH Pro Natural'
+class: FFF
+type: BVOH
+abbreviation: BVOH
+url: 'https://forward-am.com/material-portfolio/ultrafuse-filaments-for-fused-filaments-fabrication-fff/support-filaments/ultrafuse-bvoh-pro/'
+primary_color:
+  color_rgba: '#ece8dcff'
+tags:
+- without_pigments
+- water_soluble
+properties:
+  min_print_temperature: 210
+  max_print_temperature: 250
+  min_bed_temperature: 55
+  max_bed_temperature: 70
+  drying_temperature: 60
+  drying_time: 240
+  min_nozzle_diameter: 0.4

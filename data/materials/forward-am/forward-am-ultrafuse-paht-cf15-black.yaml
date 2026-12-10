@@ -1,0 +1,21 @@
+uuid: '0d6e69e4-d83b-54bd-9a4c-48e39e946598'
+slug: forward-am-ultrafuse-paht-cf15-black
+brand:
+  slug: forward-am
+name: 'Ultrafuse® PAHT CF15 Black'
+class: FFF
+type: PA6
+abbreviation: PA6
+url: 'https://forward-am.com/material-portfolio/ultrafuse-filaments-for-fused-filaments-fabrication-fff/reinforced-filaments/ultrafuse-paht-cf15/'
+primary_color:
+  color_rgba: '#0a0a0dff'
+tags:
+- contains_carbon_fiber
+- abrasive
+properties:
+  min_print_temperature: 250
+  max_print_temperature: 270
+  min_bed_temperature: 65
+  max_bed_temperature: 85
+  min_nozzle_diameter: 0.6
+  density: 1.23

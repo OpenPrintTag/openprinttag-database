@@ -1,0 +1,21 @@
+uuid: f544963d-e6d8-56d5-8d37-0c72c3ca877d
+slug: forward-am-ultrafuse-asa-black
+brand:
+  slug: forward-am
+name: 'Ultrafuse® ASA Black'
+class: FFF
+type: ASA
+abbreviation: ASA
+url: 'https://forward-am.com/material-portfolio/ultrafuse-filaments-for-fused-filaments-fabrication-fff/engineering-filaments/ultrafuse-asa/'
+primary_color:
+  color_rgba: '#0a0a0dff'
+tags:
+- uv_resistant
+- filtration_recommended
+properties:
+  min_print_temperature: 260
+  max_print_temperature: 280
+  min_bed_temperature: 100
+  max_bed_temperature: 120
+  min_nozzle_diameter: 0.4
+  density: 1.07

@@ -1,0 +1,22 @@
+uuid: '2868f138-5f7d-5a94-b4eb-1209fb1e03f2'
+slug: forward-am-ultrafuse-asa-natural
+brand:
+  slug: forward-am
+name: 'Ultrafuse® ASA Natural'
+class: FFF
+type: ASA
+abbreviation: ASA
+url: 'https://forward-am.com/material-portfolio/ultrafuse-filaments-for-fused-filaments-fabrication-fff/engineering-filaments/ultrafuse-asa/'
+primary_color:
+  color_rgba: '#ece8dcff'
+tags:
+- without_pigments
+- uv_resistant
+- filtration_recommended
+properties:
+  min_print_temperature: 260
+  max_print_temperature: 280
+  min_bed_temperature: 100
+  max_bed_temperature: 120
+  min_nozzle_diameter: 0.4
+  density: 1.07

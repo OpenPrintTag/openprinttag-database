@@ -1,0 +1,17 @@
+uuid: '7373147f-c51c-5e7d-b8a7-e7860c6d7020'
+slug: forward-am-ultrafuse-pet-red
+brand:
+  slug: forward-am
+name: 'Ultrafuse® PET Red'
+class: FFF
+type: PET
+abbreviation: PET
+url: 'https://forward-am.com/material-portfolio/ultrafuse-filaments-for-fused-filaments-fabrication-fff/standard-filaments/ultrafuse-pet/'
+primary_color:
+  color_rgba: '#cc0605ff'
+properties:
+  min_print_temperature: 210
+  max_print_temperature: 230
+  min_bed_temperature: 60
+  max_bed_temperature: 80
+  min_nozzle_diameter: 0.4

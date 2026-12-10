@@ -1,0 +1,18 @@
+uuid: '731cb12f-bba6-5c5b-abf2-5040bdd49d27'
+slug: forward-am-ultrafuse-tpu-95a-black
+brand:
+  slug: forward-am
+name: 'Ultrafuse® TPU 95A Black'
+class: FFF
+type: TPU
+abbreviation: TPU
+url: 'https://forward-am.com/material-portfolio/ultrafuse-filaments-for-fused-filaments-fabrication-fff/flexible-filaments/ultrafuse-tpu-95a/'
+primary_color:
+  color_rgba: '#0a0a0dff'
+properties:
+  min_print_temperature: 210
+  max_print_temperature: 230
+  min_bed_temperature: 40
+  max_bed_temperature: 40
+  hardness_shore_a: 95
+  min_nozzle_diameter: 0.4

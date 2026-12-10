@@ -1,0 +1,20 @@
+uuid: '6a1dc037-2183-5b66-94b3-3be1238cdc54'
+slug: forward-am-ultrafuse-abs-grey
+brand:
+  slug: forward-am
+name: 'Ultrafuse® ABS Grey'
+class: FFF
+type: ABS
+abbreviation: ABS
+url: 'https://forward-am.com/material-portfolio/ultrafuse-filaments-for-fused-filaments-fabrication-fff/standard-filaments/ultrafuse-abs/'
+primary_color:
+  color_rgba: '#91969aff'
+tags:
+- filtration_recommended
+properties:
+  min_print_temperature: 240
+  max_print_temperature: 260
+  min_bed_temperature: 90
+  max_bed_temperature: 110
+  min_nozzle_diameter: 0.4
+  density: 1.04

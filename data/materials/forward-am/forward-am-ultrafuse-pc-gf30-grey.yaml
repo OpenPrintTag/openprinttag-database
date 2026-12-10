@@ -1,0 +1,21 @@
+uuid: '3c4fb801-2db5-5bd4-9756-1c168542da01'
+slug: forward-am-ultrafuse-pc-gf30-grey
+brand:
+  slug: forward-am
+name: 'Ultrafuse® PC GF30 Grey'
+class: FFF
+type: PC
+abbreviation: PC
+url: 'https://forward-am.com/material-portfolio/ultrafuse-filaments-for-fused-filaments-fabrication-fff/reinforced-filaments/ultrafuse-pc-gf30/'
+primary_color:
+  color_rgba: '#91969aff'
+tags:
+- contains_glass_fiber
+- abrasive
+- filtration_recommended
+properties:
+  min_print_temperature: 280
+  max_print_temperature: 330
+  min_bed_temperature: 80
+  max_bed_temperature: 100
+  min_nozzle_diameter: 0.6
