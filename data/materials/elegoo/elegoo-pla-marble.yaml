@@ -6,6 +6,7 @@ name: PLA Marble
 class: FFF
 type: PLA
 abbreviation: PLA
+url: https://us.elegoo.com/products/pla-marble
 primary_color:
   color_rgba: '#c3ccd5ff'
 tags:
@@ -14,4 +15,12 @@ tags:
 photos:
 - url: https://files.openprinttag.org/elegoo/elegoo-pla-marble/1bd675bc9499.png
   type: unspecified
-properties: {}
+properties:
+  min_print_temperature: 190
+  max_print_temperature: 220
+  min_bed_temperature: 35
+  max_bed_temperature: 65
+  density: 1.23
+  drying_temperature: 50
+  drying_time: 480
+  min_nozzle_diameter: 0.4
