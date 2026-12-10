@@ -4,18 +4,14 @@ brand:
   slug: grauts
 name: "PA+15%CF Black"
 class: FFF
-type: PA
 abbreviation: PA-CF
 primary_color:
-  color_rgba: "#3B4243FF"
+  color_rgba: "#3b4243ff"
 tags:
   - abrasive
   - contains_carbon_fiber
-  - chamber_recommended
-  - hardened_nozzle_required
-  - esd
+  - esd_safe
 properties:
-  diameter: 1.75
   min_print_temperature: 260
   max_print_temperature: 280
   min_bed_temperature: 80
@@ -24,10 +20,3 @@ properties:
   max_chamber_temperature: 80
   drying_temperature: 90
   drying_time: 300
-  min_print_speed: 30
-  max_print_speed: 60
-  glass_transition_temperature: 75
-  heat_deflection_temperature: 150
-  tensile_strength: 157
-  tensile_modulus: 11200
-  shrinkage: 0.1
