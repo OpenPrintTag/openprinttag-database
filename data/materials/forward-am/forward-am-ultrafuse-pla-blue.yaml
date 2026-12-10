@@ -1,0 +1,18 @@
+uuid: d8a0da39-3825-5e5d-854f-ccac62a49466
+slug: forward-am-ultrafuse-pla-blue
+brand:
+  slug: forward-am
+name: 'Ultrafuse® PLA Blue'
+class: FFF
+type: PLA
+abbreviation: PLA
+url: 'https://forward-am.com/material-portfolio/ultrafuse-filaments-for-fused-filaments-fabrication-fff/standard-filaments/ultrafuse-pla/'
+primary_color:
+  color_rgba: '#20214fff'
+properties:
+  min_print_temperature: 210
+  max_print_temperature: 230
+  min_bed_temperature: 50
+  max_bed_temperature: 70
+  min_nozzle_diameter: 0.4
+  density: 1.24

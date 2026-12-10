@@ -1,0 +1,20 @@
+uuid: c2cae0ba-0363-5945-90a7-e8d932031fcd
+slug: forward-am-ultrafuse-abs-natural-white
+brand:
+  slug: forward-am
+name: 'Ultrafuse® ABS Natural White'
+class: FFF
+type: ABS
+abbreviation: ABS
+url: 'https://forward-am.com/material-portfolio/ultrafuse-filaments-for-fused-filaments-fabrication-fff/standard-filaments/ultrafuse-abs/'
+primary_color:
+  color_rgba: '#f0ede4ff'
+tags:
+- filtration_recommended
+properties:
+  min_print_temperature: 240
+  max_print_temperature: 260
+  min_bed_temperature: 90
+  max_bed_temperature: 110
+  min_nozzle_diameter: 0.4
+  density: 1.04

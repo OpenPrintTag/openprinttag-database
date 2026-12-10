@@ -1,0 +1,21 @@
+uuid: f8b8ea4d-c134-5acf-8067-11fb0a1982fe
+slug: forward-am-ultrafuse-pc-abs-fr-black
+brand:
+  slug: forward-am
+name: 'Ultrafuse® PC/ABS FR Black'
+class: FFF
+type: ABS
+abbreviation: ABS
+url: 'https://forward-am.com/material-portfolio/ultrafuse-filaments-for-fused-filaments-fabrication-fff/engineering-filaments/ultrafuse-pc-abs-fr/'
+primary_color:
+  color_rgba: '#0a0a0dff'
+tags:
+- blend
+- self_extinguishing
+- filtration_recommended
+properties:
+  min_print_temperature: 260
+  max_print_temperature: 280
+  min_bed_temperature: 90
+  max_bed_temperature: 110
+  min_nozzle_diameter: 0.4

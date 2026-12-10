@@ -1,0 +1,20 @@
+uuid: f10fefbd-1875-503c-b23e-7c3dda9fecd5
+slug: forward-am-ultrafuse-pp-gf30-black
+brand:
+  slug: forward-am
+name: 'Ultrafuse® PP GF30 Black'
+class: FFF
+type: PP
+abbreviation: PP
+url: 'https://forward-am.com/material-portfolio/ultrafuse-filaments-for-fused-filaments-fabrication-fff/reinforced-filaments/ultrafuse-pp-gf30/'
+primary_color:
+  color_rgba: '#0a0a0dff'
+tags:
+- contains_glass_fiber
+- abrasive
+properties:
+  min_print_temperature: 240
+  max_print_temperature: 260
+  min_bed_temperature: 20
+  max_bed_temperature: 40
+  min_nozzle_diameter: 0.6

@@ -1,0 +1,17 @@
+uuid: '3a8dbbb4-f2d8-5db8-a485-15945f552724'
+slug: forward-am-ultrafuse-pla-pro1-natural-white
+brand:
+  slug: forward-am
+name: 'Ultrafuse® PLA PRO1 Natural White'
+class: FFF
+type: PLA
+abbreviation: PLA
+url: 'https://forward-am.com/material-portfolio/ultrafuse-filaments-for-fused-filaments-fabrication-fff/engineering-filaments/ultrafuse-pla-pro1/'
+primary_color:
+  color_rgba: '#f0ede4ff'
+properties:
+  min_print_temperature: 200
+  max_print_temperature: 220
+  min_bed_temperature: 50
+  max_bed_temperature: 70
+  min_nozzle_diameter: 0.4

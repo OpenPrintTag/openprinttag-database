@@ -1,0 +1,20 @@
+uuid: '023b6975-f037-5b32-871c-f1c0b3d8b1ff'
+slug: forward-am-ultrafuse-abs-blue
+brand:
+  slug: forward-am
+name: 'Ultrafuse® ABS Blue'
+class: FFF
+type: ABS
+abbreviation: ABS
+url: 'https://forward-am.com/material-portfolio/ultrafuse-filaments-for-fused-filaments-fabrication-fff/standard-filaments/ultrafuse-abs/'
+primary_color:
+  color_rgba: '#20214fff'
+tags:
+- filtration_recommended
+properties:
+  min_print_temperature: 240
+  max_print_temperature: 260
+  min_bed_temperature: 90
+  max_bed_temperature: 110
+  min_nozzle_diameter: 0.4
+  density: 1.04

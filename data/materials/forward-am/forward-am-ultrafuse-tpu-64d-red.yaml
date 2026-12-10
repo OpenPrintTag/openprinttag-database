@@ -1,0 +1,18 @@
+uuid: '6cf9f01d-747c-58b3-b081-67c2a96480a4'
+slug: forward-am-ultrafuse-tpu-64d-red
+brand:
+  slug: forward-am
+name: 'Ultrafuse® TPU 64D Red'
+class: FFF
+type: TPU
+abbreviation: TPU
+url: 'https://forward-am.com/material-portfolio/ultrafuse-filaments-for-fused-filaments-fabrication-fff/flexible-filaments/ultrafuse-tpu-64d/'
+primary_color:
+  color_rgba: '#cc0605ff'
+properties:
+  min_print_temperature: 230
+  max_print_temperature: 255
+  min_bed_temperature: 40
+  max_bed_temperature: 60
+  hardness_shore_d: 64
+  min_nozzle_diameter: 0.4

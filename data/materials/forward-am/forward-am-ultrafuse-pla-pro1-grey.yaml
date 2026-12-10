@@ -1,0 +1,17 @@
+uuid: b6a8e40d-7255-5511-908d-5016adda4c1c
+slug: forward-am-ultrafuse-pla-pro1-grey
+brand:
+  slug: forward-am
+name: 'Ultrafuse® PLA PRO1 Grey'
+class: FFF
+type: PLA
+abbreviation: PLA
+url: 'https://forward-am.com/material-portfolio/ultrafuse-filaments-for-fused-filaments-fabrication-fff/engineering-filaments/ultrafuse-pla-pro1/'
+primary_color:
+  color_rgba: '#91969aff'
+properties:
+  min_print_temperature: 200
+  max_print_temperature: 220
+  min_bed_temperature: 50
+  max_bed_temperature: 70
+  min_nozzle_diameter: 0.4

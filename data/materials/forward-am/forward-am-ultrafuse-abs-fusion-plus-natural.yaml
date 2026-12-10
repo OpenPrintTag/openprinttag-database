@@ -1,0 +1,21 @@
+uuid: '30ffae0e-6d94-57a0-b4fb-a7086f50ae43'
+slug: forward-am-ultrafuse-abs-fusion-plus-natural
+brand:
+  slug: forward-am
+name: 'Ultrafuse® ABS Fusion+ Natural'
+class: FFF
+type: ABS
+abbreviation: ABS
+url: 'https://forward-am.com/material-portfolio/ultrafuse-filaments-for-fused-filaments-fabrication-fff/engineering-filaments/ultrafuse-abs-fusion/'
+primary_color:
+  color_rgba: '#ece8dcff'
+tags:
+- without_pigments
+- filtration_recommended
+properties:
+  min_print_temperature: 240
+  max_print_temperature: 260
+  min_bed_temperature: 100
+  max_bed_temperature: 120
+  min_nozzle_diameter: 0.4
+  density: 1.08

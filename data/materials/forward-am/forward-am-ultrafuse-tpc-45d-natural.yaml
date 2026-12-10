@@ -1,0 +1,20 @@
+uuid: '51f1829d-0d6b-56db-8805-98ad69a2bad6'
+slug: forward-am-ultrafuse-tpc-45d-natural
+brand:
+  slug: forward-am
+name: 'Ultrafuse® TPC 45D Natural'
+class: FFF
+type: TPC
+abbreviation: TPC
+url: 'https://filament2print.com/en/outlet/1929-tpc-45d-ultrafuse.html'
+primary_color:
+  color_rgba: '#ece8dcff'
+tags:
+- without_pigments
+properties:
+  min_print_temperature: 220
+  max_print_temperature: 240
+  min_bed_temperature: 20
+  max_bed_temperature: 60
+  hardness_shore_d: 45
+  density: 1.15

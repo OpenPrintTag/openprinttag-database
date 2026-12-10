@@ -1,0 +1,21 @@
+uuid: a2f27d99-0446-5f73-bd19-178c2b343a16
+slug: forward-am-ultrafuse-asa-army-green
+brand:
+  slug: forward-am
+name: 'Ultrafuse® ASA Army Green'
+class: FFF
+type: ASA
+abbreviation: ASA
+url: 'https://forward-am.com/material-portfolio/ultrafuse-filaments-for-fused-filaments-fabrication-fff/engineering-filaments/ultrafuse-asa/'
+primary_color:
+  color_rgba: '#4b5320ff'
+tags:
+- uv_resistant
+- filtration_recommended
+properties:
+  min_print_temperature: 260
+  max_print_temperature: 280
+  min_bed_temperature: 100
+  max_bed_temperature: 120
+  min_nozzle_diameter: 0.4
+  density: 1.07
