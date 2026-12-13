@@ -1,0 +1,10 @@
+uuid: ad1421ab-3257-4438-b747-f138a291953e
+slug: eryone-tpu-95a-black-500-spool
+class: FFF
+material:
+  slug: eryone-tpu-95a-black
+nominal_netto_full_weight: 500
+container:
+  slug: eryone-cardboard-spool-500g
+filament_diameter: 1.75
+filament_diameter_tolerance: 0.03
