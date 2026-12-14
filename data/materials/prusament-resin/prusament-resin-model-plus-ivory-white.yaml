@@ -1,0 +1,18 @@
+uuid: c4bc8fdd-6948-58e9-8ebd-c17adc561028
+slug: prusament-resin-model-plus-ivory-white
+brand:
+  slug: prusament-resin
+class: SLA
+name: Model+ Ivory White
+abbreviation: ''
+properties:
+  density: 1.1
+  cure_wavelength: 405
+  viscosity_18c: 602
+  viscosity_25c: 315
+  viscosity_40c: 101
+  viscosity_60c: 33
+primary_color:
+  color_rgba: '#e5ccabff'
+tags:
+- biocompatible
