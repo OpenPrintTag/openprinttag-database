@@ -1,0 +1,19 @@
+uuid: efae30bc-eaeb-5f78-b27c-9cf1811c128a
+slug: prusament-resin-model-plus-transparent-blue
+brand:
+  slug: prusament-resin
+class: SLA
+name: Model+ Transparent Blue
+abbreviation: ''
+properties:
+  density: 1.1
+  cure_wavelength: 405
+  viscosity_18c: 623
+  viscosity_25c: 324
+  viscosity_40c: 104
+  viscosity_60c: 34
+primary_color:
+  color_rgba: '#00107bff'
+tags:
+- biocompatible
+- translucent
