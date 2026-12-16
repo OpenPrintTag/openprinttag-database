@@ -1,0 +1,19 @@
+uuid: 4a0181cb-395b-544f-b9de-c2c4c8a05253
+slug: novtau-pla-translucent
+brand:
+  slug: novtau
+brand_specific_id: pla-translucent
+name: PLA Translucent
+class: FFF
+type: PLA
+abbreviation: PLA
+url: https://novtau.com/filaments/pla-translucent
+tags:
+- translucent
+properties:
+  min_print_temperature: 190
+  max_print_temperature: 230
+  min_bed_temperature: 25
+  max_bed_temperature: 60
+  drying_temperature: 55
+  drying_time: 360

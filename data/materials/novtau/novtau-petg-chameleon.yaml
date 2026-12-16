@@ -1,0 +1,19 @@
+uuid: 7ea4e375-67d8-5c8b-aad5-2116a7abbbb7
+slug: novtau-petg-chameleon
+brand:
+  slug: novtau
+brand_specific_id: petg-chameleon
+name: PETG Chameleon
+class: FFF
+type: PETG
+abbreviation: PETG
+url: https://novtau.com/filaments/petg-chameleon
+tags:
+- iridescent
+properties:
+  min_print_temperature: 230
+  max_print_temperature: 255
+  min_bed_temperature: 60
+  max_bed_temperature: 80
+  drying_temperature: 65
+  drying_time: 360

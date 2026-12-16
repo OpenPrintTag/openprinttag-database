@@ -1,0 +1,17 @@
+uuid: ac0425d3-d4e7-5dc6-9a7a-2cbfccd5b029
+slug: novtau-tpu-flexible
+brand:
+  slug: novtau
+brand_specific_id: tpu-flexible
+name: TPU Flexible
+class: FFF
+type: TPU
+abbreviation: TPU
+url: https://novtau.com/filaments/tpu-flexible
+properties:
+  min_print_temperature: 220
+  max_print_temperature: 240
+  min_bed_temperature: 30
+  max_bed_temperature: 60
+  drying_temperature: 70
+  drying_time: 480

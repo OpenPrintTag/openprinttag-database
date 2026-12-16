@@ -1,0 +1,16 @@
+uuid: 342c25b8-f0eb-5089-a228-23ce109691e5
+slug: novtau-tpu-75d
+brand:
+  slug: novtau
+brand_specific_id: tpu-75d
+name: TPU 75D
+class: FFF
+type: TPU
+abbreviation: TPU
+url: https://novtau.com/filaments/tpu-75d
+properties:
+  min_print_temperature: 225
+  max_print_temperature: 250
+  min_bed_temperature: 45
+  max_bed_temperature: 65
+  hardness_shore_d: 75

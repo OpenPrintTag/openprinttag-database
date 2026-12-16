@@ -1,0 +1,20 @@
+uuid: 5bddd395-5306-546d-895e-9c0a55aacfb8
+slug: novtau-pla-matte-multi-color
+brand:
+  slug: novtau
+brand_specific_id: pla-matte-multi-color
+name: PLA Matte Multi-Color
+class: FFF
+type: PLA
+abbreviation: PLA
+url: https://novtau.com/filaments/pla-matte-multi-color
+tags:
+- matte
+- coextruded
+properties:
+  min_print_temperature: 190
+  max_print_temperature: 230
+  min_bed_temperature: 25
+  max_bed_temperature: 60
+  drying_temperature: 55
+  drying_time: 360

@@ -1,0 +1,17 @@
+uuid: 074a790d-54d3-553d-9fa8-a6fb24dbda4b
+slug: novtau-tpu-silk
+brand:
+  slug: novtau
+brand_specific_id: tpu-silk
+name: TPU Silk
+class: FFF
+type: TPU
+abbreviation: TPU
+url: https://novtau.com/filaments/tpu-silk
+tags:
+- silk
+properties:
+  min_print_temperature: 215
+  max_print_temperature: 235
+  min_bed_temperature: 35
+  max_bed_temperature: 60

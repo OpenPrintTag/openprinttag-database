@@ -1,0 +1,19 @@
+uuid: 898e4832-705a-558b-b932-e5d43399f7b1
+slug: novtau-petg-marble
+brand:
+  slug: novtau
+brand_specific_id: petg-marble
+name: PETG Marble
+class: FFF
+type: PETG
+abbreviation: PETG
+url: https://novtau.com/filaments/petg-marble
+tags:
+- imitates_marble
+properties:
+  min_print_temperature: 240
+  max_print_temperature: 270
+  min_bed_temperature: 65
+  max_bed_temperature: 75
+  drying_temperature: 65
+  drying_time: 480
