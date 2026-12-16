@@ -1,0 +1,19 @@
+uuid: c6b9045f-b36e-5441-b529-302ff07e748a
+slug: novtau-petg-multi-color
+brand:
+  slug: novtau
+brand_specific_id: petg-multi-color
+name: PETG Multi-Color
+class: FFF
+type: PETG
+abbreviation: PETG
+url: https://novtau.com/filaments/petg-multi-color
+tags:
+- coextruded
+properties:
+  min_print_temperature: 240
+  max_print_temperature: 270
+  min_bed_temperature: 65
+  max_bed_temperature: 75
+  drying_temperature: 65
+  drying_time: 480

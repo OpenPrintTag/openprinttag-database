@@ -1,0 +1,18 @@
+uuid: ffade901-3d3d-5ca4-93be-cde0895a30fc
+slug: novtau-petg-glow
+brand:
+  slug: novtau
+brand_specific_id: petg-glow
+name: PETG Glow
+class: FFF
+type: PETG
+abbreviation: PETG
+url: https://novtau.com/filaments/petg-glow
+tags:
+- glow_in_the_dark
+- abrasive
+properties:
+  min_print_temperature: 230
+  max_print_temperature: 255
+  min_bed_temperature: 70
+  max_bed_temperature: 85

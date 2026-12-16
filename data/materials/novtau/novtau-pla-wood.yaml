@@ -1,0 +1,19 @@
+uuid: 790caca4-613e-5eb0-bf02-7dfbc2376430
+slug: novtau-pla-wood
+brand:
+  slug: novtau
+brand_specific_id: pla-wood
+name: PLA Wood
+class: FFF
+type: PLA
+abbreviation: PLA
+url: https://novtau.com/filaments/pla-wood
+tags:
+- contains_wood
+properties:
+  min_print_temperature: 210
+  max_print_temperature: 235
+  min_bed_temperature: 55
+  max_bed_temperature: 65
+  drying_temperature: 55
+  drying_time: 480
