@@ -1,0 +1,17 @@
+uuid: 36a7d1ea-6e8b-5610-b624-12bb758bd541
+slug: novtau-tpu-multi-color
+brand:
+  slug: novtau
+brand_specific_id: tpu-multi-color
+name: TPU Multi-Color
+class: FFF
+type: TPU
+abbreviation: TPU
+url: https://novtau.com/filaments/tpu-multi-color
+tags:
+- coextruded
+properties:
+  min_print_temperature: 215
+  max_print_temperature: 235
+  min_bed_temperature: 35
+  max_bed_temperature: 60

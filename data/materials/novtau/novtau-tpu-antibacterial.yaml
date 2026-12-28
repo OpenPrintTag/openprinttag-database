@@ -1,0 +1,17 @@
+uuid: 1e14aaed-57a6-5e26-86ea-4931837c752e
+slug: novtau-tpu-antibacterial
+brand:
+  slug: novtau
+brand_specific_id: tpu-antibacterial
+name: TPU Antibacterial
+class: FFF
+type: TPU
+abbreviation: TPU
+url: https://novtau.com/filaments/tpu-antibacterial
+tags:
+- antibacterial
+properties:
+  min_print_temperature: 210
+  max_print_temperature: 235
+  min_bed_temperature: 35
+  max_bed_temperature: 60

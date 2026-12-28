@@ -1,0 +1,20 @@
+uuid: 4752000c-39f5-5c9b-8f77-ddcb80bd54b1
+slug: novtau-hips
+brand:
+  slug: novtau
+brand_specific_id: hips
+name: HIPS
+class: FFF
+type: HIPS
+abbreviation: HIPS
+url: https://novtau.com/filaments/hips
+tags:
+- limonene_soluble
+- filtration_recommended
+properties:
+  min_print_temperature: 220
+  max_print_temperature: 260
+  min_bed_temperature: 80
+  max_bed_temperature: 100
+  drying_temperature: 65
+  drying_time: 240

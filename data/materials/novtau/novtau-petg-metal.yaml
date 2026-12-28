@@ -1,0 +1,19 @@
+uuid: 41e8c07e-692e-55bd-be0e-5383b537c57e
+slug: novtau-petg-metal
+brand:
+  slug: novtau
+brand_specific_id: petg-metal
+name: PETG Metallic
+class: FFF
+type: PETG
+abbreviation: PETG
+url: https://novtau.com/filaments/petg-metal
+tags:
+- imitates_metal
+properties:
+  min_print_temperature: 240
+  max_print_temperature: 270
+  min_bed_temperature: 65
+  max_bed_temperature: 75
+  drying_temperature: 65
+  drying_time: 480

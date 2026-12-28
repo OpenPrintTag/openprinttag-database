@@ -1,0 +1,16 @@
+uuid: a54b6803-4f8e-5192-88e6-78fed6fd1259
+slug: novtau-tpu-98a
+brand:
+  slug: novtau
+brand_specific_id: tpu-98a
+name: TPU 98A
+class: FFF
+type: TPU
+abbreviation: TPU
+url: https://novtau.com/filaments/tpu-98a
+properties:
+  min_print_temperature: 220
+  max_print_temperature: 245
+  min_bed_temperature: 40
+  max_bed_temperature: 65
+  hardness_shore_a: 98

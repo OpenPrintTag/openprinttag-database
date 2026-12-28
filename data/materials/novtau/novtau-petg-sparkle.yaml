@@ -1,0 +1,19 @@
+uuid: f0206421-a137-52cc-a1fe-8de7f18ace10
+slug: novtau-petg-sparkle
+brand:
+  slug: novtau
+brand_specific_id: petg-sparkle
+name: PETG Sparkle
+class: FFF
+type: PETG
+abbreviation: PETG
+url: https://novtau.com/filaments/petg-sparkle
+tags:
+- glitter
+properties:
+  min_print_temperature: 240
+  max_print_temperature: 270
+  min_bed_temperature: 65
+  max_bed_temperature: 75
+  drying_temperature: 65
+  drying_time: 480
