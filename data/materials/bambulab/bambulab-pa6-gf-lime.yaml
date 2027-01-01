@@ -18,7 +18,7 @@ photos:
     type: unspecified
 properties:
   density: 1.14
-  min_print_temperature: 360
+  min_print_temperature: 260
   max_print_temperature: 290
   min_bed_temperature: 80
   max_bed_temperature: 100
